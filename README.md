@@ -1,4 +1,4 @@
-# KD-Meu-Buteco
+# Butecos-BH
 
 Uma aplicação para encontrar os melhores butecos de Belo Horizonte - MG perto de sua localização.
 
